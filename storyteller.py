@@ -7,7 +7,7 @@ from gtts import gTTS
 
 # --- 1. Page Setup ---
 st.set_page_config(page_title="TaleWeaver AI", layout="wide")
-st.title("📚 TaleWeaver: The AI Storyteller")
+st.title("TaleWeaver: The AI Storyteller")
 st.caption("Let's write a story together! Upload a photo, or start a sentence in the chat.")
 
 # --- 2. Load Models ---
